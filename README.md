@@ -6,9 +6,9 @@
 
 <p align="center">
   <a href="https://github.com/yourusername">
-    <img src="https://img.shields.io/github/followers/yourusername?style=for-the-badge" />
+    <img src="https://img.shields.io/github/followers/Pranavgitty?style=for-the-badge" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=yourusername&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=Pranavgitty&style=for-the-badge" />
 </p>
 
 ---
@@ -64,9 +64,8 @@
 
 ## 📌 Featured Projects
 
-* 🎵 **YouTube TUI** — Terminal-first YouTube client with thumbnails, mpv integration, and downloads.
 * 📚 **DSA Obsidian Toolkit** — Automates competitive programming note management.
-* 🖥 **Hyprland Configurations** — Personal Linux desktop customization and workflow automation.
+* 🖥 **HyWal** — A wallpaper switcher built for hyprland.
 
 ---
 
