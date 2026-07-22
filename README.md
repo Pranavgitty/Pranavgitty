@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Pranav</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?center=true&lines=Full-stack+development+larper;Linux+enthusiast;Cybersecurity+explorer" />
+  <img src="https://readme-typing-svg.herokuapp.com?center=true&lines=Full-stack+development+larper;Linux+enthusiast" />
 </p>
 
 ---
